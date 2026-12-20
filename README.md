@@ -15,7 +15,7 @@ To confirm the softlink has been created properly:
 
 `ls -l ~/.bashrc`
 Expect: 
->  /home/<user>/.bashrc -> /home/<user>/dotfiles/bashrc
+>  /home/user/.bashrc -> /home/user/dotfiles/bashrc
 
 ### Theme
 ```bash
