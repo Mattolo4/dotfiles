@@ -127,7 +127,10 @@ if [ -f "/opt/pal/$PAL_DISTRO/setup.bash" ]; then
    source /opt/pal/$PAL_DISTRO/setup.bash
 fi
 
-source ~/pal_scm_utils/bash/.pal_profile
+# PAL Profile.
+if [ -f ~/pal_scm_utils/bash/.pal_profile ]; then
+    . ~/pal_scm_utils/bash/.pal_profile
+fi
 
 
 # FZF dep
